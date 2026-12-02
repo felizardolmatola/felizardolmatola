@@ -1,72 +1,52 @@
-<p align="center" style="margin: 16px 4px 8px;">
-    <img src="./assets/greetings.gif" alt="Hello World" />
-</p>
-
-<h1 align="center">
-    Hi <img src="./assets/wave.gif" height="26" alt="there">, I'm Felizardo Lázaro Matola
-</h1>
-
-<p align="center" style="margin: 16px 4px 8px;">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=54A6FF&center=true&vCenter=true&multiline=true&width=710&height=70&lines=Welcome+to+my+GitHub+Profile;I+am+a+Full+Stack+Developer+and+UI%2FUX+Designer+from+Mozambique" alt="Welcome to my GitHub Profile. I am a Full Stack Developer and UI/UX Designer from Mozambique." />
+<p align="center">
+  <img src="./assets/banner.svg" alt="Felizardo Lazaro Matola" width="100%" />
 </p>
 
 <p align="center">
-    <b>Full Stack Developer | Artificial Intelligence | UI/UX Design</b><br>
-    Based in Beira, Mozambique
-</p>
-
-<h3 align="center" style="margin: 16px 4px;">
-    <a href="https://SEU-PORTFOLIO-AQUI">My Portfolio Website</a>
-</h3>
-
-<p align="justify">
-    I am a Full Stack Developer focused on building modern, responsive, and functional web applications, from designing user interfaces to implementing back-end functionality and database integration.<br /><br />
-    I work with technologies such as Python, React, JavaScript, TypeScript, Node.js, SQL, and PostgreSQL. I also have an interest in UI/UX Design, using Figma to create intuitive interfaces and enhance the user experience.<br /><br />
-    Professionally, I have worked as a Software Engineer (Apprentice) at BYU-Pathway Worldwide and as an IT Specialist (Apprentice) at Universidade Católica de Moçambique, and I have done freelance work as a Web Designer for Rockseat and as a Web Developer for Alura. I am also a student at Brigham Young University.<br /><br />
-    Beyond technical skills, I value critical thinking, problem-solving, and a strong understanding of business models. I aim to identify opportunities, transform ideas into digital solutions, and develop products that address real user needs.<br /><br />
-    I believe in continuous learning, clean code, and innovation as essential foundations for building efficient and sustainable technology solutions. My goal is to contribute to challenging projects, grow professionally, and create meaningful value through technology.
+  <a href="https://www.linkedin.com/in/felizardo-matola/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:felizardolmatola@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-D93025?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="https://SEU-PORTFOLIO-AQUI"><img src="https://img.shields.io/badge/PORTFÓLIO-1f2328?style=flat-square&logo=github&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://wa.me/258875621738"><img src="https://img.shields.io/badge/WHATSAPP-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://instagram.com/matola.dev"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <p align="center" style="margin: 16px 4px 8px;">
-    <img src="./assets/dev-working_rounded.gif" alt="working developer">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=54A6FF&center=true&vCenter=true&multiline=true&width=710&height=70&lines=Bem-vindo+ao+meu+perfil+do+GitHub;Sou+Desenvolvedor+Full+Stack+e+Designer+UI%2FUX+de+Mo%C3%A7ambique" alt="Bem-vindo ao meu perfil do GitHub. Sou Desenvolvedor Full Stack e Designer UI/UX de Moçambique." />
+</p>
+
+<p align="center">
+    <b>Desenvolvedor Full Stack | Inteligência Artificial | Design UI/UX</b><br>
+    Baseado na Beira, Moçambique
+</p>
+
+<h3 align="center" style="margin: 16px 4px;">
+    <a href="https://SEU-PORTFOLIO-AQUI">O Meu Portfólio</a>
+</h3>
+
+<p align="justify">
+    Sou Desenvolvedor Full Stack e foco-me em criar aplicações web modernas, responsivas e funcionais, desde o desenho das interfaces até à implementação do back-end e à integração com bases de dados.<br /><br />
+    Trabalho com tecnologias como Python, React, JavaScript, TypeScript, Node.js, SQL e PostgreSQL. Tenho também interesse em Design UI/UX, usando o Figma para criar interfaces intuitivas e melhorar a experiência do utilizador.<br /><br />
+    Profissionalmente, trabalhei como Engenheiro de Software (Aprendiz) na BYU-Pathway Worldwide e como Especialista de TI (Aprendiz) na Universidade Católica de Moçambique, e fiz trabalhos freelance como Web Designer para a Rockseat e como Desenvolvedor Web para a Alura. Sou também estudante na Brigham Young University.<br /><br />
+    Para além das competências técnicas, valorizo o pensamento crítico, a resolução de problemas e um bom entendimento de modelos de negócio. O meu objetivo é identificar oportunidades, transformar ideias em soluções digitais e desenvolver produtos que respondam às necessidades reais dos utilizadores.<br /><br />
+    Acredito que a aprendizagem contínua, o código limpo e a inovação são bases essenciais para construir soluções tecnológicas eficientes e sustentáveis. O meu objetivo é contribuir para projetos desafiantes, crescer profissionalmente e criar valor real através da tecnologia.
+</p>
+
+<p align="center" style="margin: 16px 4px 8px;">
+    <img src="./assets/dev-working_rounded.gif" alt="desenvolvedor a trabalhar">
 </p>
 
 <p align="center" style="margin: 16px 4px 16px;">
     <a href="https://github.com/felizardolmatola" target="blank">
-        <img src="https://img.shields.io/github/followers/felizardolmatola?logo=github&style=for-the-badge" alt="github followers" />
+        <img src="https://img.shields.io/github/followers/felizardolmatola?logo=github&style=for-the-badge" alt="seguidores no github" />
     </a>
 </p>
 
 <p align="center" style="font-size: 16px;">
-    ⚡ Fun fact: <strong>Continuous learning, clean code, and innovation drive everything I build.</strong>
+    ⚡ Curiosidade: <strong>A aprendizagem contínua, o código limpo e a inovação guiam tudo o que construo.</strong>
 </p>
 
 <h3 align="center" style="margin: 32px 4px 8px; font-size: 24px;">
-    Connect with me:
-</h3>
-<p align="center" style="margin: 16px 4px 8px;">
-    <a href="mailto:felizardolmatola@gmail.com" target="blank" rel="noreferrer">
-        <img align="center" src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" alt="felizardolmatola@gmail.com" height="30" width="30" style="background: #ffffff; border-radius: 5px; border: 1px solid #000000; margin: 0 2px; padding: 2px;" />
-    </a>
-    <a href="https://www.linkedin.com/in/felizardo-matola/" target="blank" rel="noreferrer">
-        <img align="center" src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" alt="https://www.linkedin.com/in/felizardo-matola/" height="30" width="30" style="background: #ffffff; border-radius: 5px; border: 1px solid #000000; margin: 0 2px; padding: 2px;" />
-    </a>
-    <a href="https://github.com/felizardolmatola" target="blank" rel="noreferrer">
-        <img align="center" src="https://www.vectorlogo.zone/logos/github/github-icon.svg" alt="https://github.com/felizardolmatola" height="30" width="30" style="background: #ffffff; border-radius: 5px; border: 1px solid #000000; margin: 0 2px; padding: 2px;" />
-    </a>
-    <a href="https://wa.me/258875621738" target="blank" rel="noreferrer">
-        <img align="center" src="https://www.vectorlogo.zone/logos/whatsapp/whatsapp-icon.svg" alt="https://wa.me/258875621738" height="30" width="30" style="background: #ffffff; border-radius: 5px; border: 1px solid #000000; margin: 0 2px; padding: 2px;" />
-    </a>
-    <a href="https://instagram.com/matola.dev" target="blank" rel="noreferrer">
-        <img align="center" src="https://www.vectorlogo.zone/logos/instagram/instagram-icon.svg" alt="https://instagram.com/matola.dev" height="30" width="30" style="background: #ffffff; border-radius: 5px; border: 1px solid #000000; margin: 0 2px; padding: 2px;" />
-    </a>
-    <a href="https://www.facebook.com/search/top?q=Felizardo%20Lazaro%20Matola" target="blank" rel="noreferrer">
-        <img align="center" src="https://www.vectorlogo.zone/logos/facebook/facebook-official.svg" alt="Facebook - Felizardo Lazaro Matola" height="30" width="30" style="background: #ffffff; border-radius: 5px; border: 1px solid #000000; margin: 0 2px; padding: 2px;" />
-    </a>
-</p>
-
-<h3 align="center" style="margin: 32px 4px 8px; font-size: 24px;">
-    Languages and Tools:
+    Linguagens e Ferramentas:
 </h3>
 <p align="center" style="margin: 16px 4px 32px;">
     <a href="https://www.python.org" target="_blank" rel="noreferrer">
@@ -117,24 +97,24 @@
 </p>
 
 <h3 align="center" style="margin: 0px 4px 8px; font-size: 24px;">
-    Skills and Areas of Interest
+    Competências e Áreas de Interesse
 </h3>
 
 <p align="center">
-    Full Stack Development · Software Engineering · Python, React, JavaScript, TypeScript, Node.js<br>
-    SQL and PostgreSQL · UI/UX Design with Figma · Artificial Intelligence
+    Desenvolvimento Full Stack · Engenharia de Software · Python, React, JavaScript, TypeScript, Node.js<br>
+    SQL e PostgreSQL · Design UI/UX com Figma · Inteligência Artificial
 </p>
 
 <h3 align="center" style="margin: 32px 4px 8px; font-size: 24px;">
-    Education and Experience
+    Formação e Experiência
 </h3>
 
 <p align="center">
-    <b>Software Engineer (Apprentice)</b>, BYU-Pathway Worldwide, Remote<br>
-    <b>IT Specialist (Apprentice)</b>, Universidade Católica de Moçambique<br>
-    <b>Web Designer (Freelance)</b>, Rockseat, Remote<br>
-    <b>Web Developer (Freelance)</b>, Alura, Remote<br>
-    <b>Student</b>, Brigham Young University
+    <b>Engenheiro de Software (Aprendiz)</b>, BYU-Pathway Worldwide, Remoto<br>
+    <b>Especialista de TI (Aprendiz)</b>, Universidade Católica de Moçambique<br>
+    <b>Web Designer (Freelance)</b>, Rockseat, Remoto<br>
+    <b>Desenvolvedor Web (Freelance)</b>, Alura, Remoto<br>
+    <b>Estudante</b>, Brigham Young University
 </p>
 
 <p align="center" style="margin: 8px 4px;">
