@@ -32,7 +32,7 @@
 </p>
 
 <p align="center" style="margin: 16px 4px 8px;">
-    <img src="./assets/dev-working_rounded.gif" alt="desenvolvedor a trabalhar">
+    <img src="./assets/dev-working.gif" alt="desenvolvedor a trabalhar">
 </p>
 
 <p align="center" style="margin: 16px 4px 16px;">
